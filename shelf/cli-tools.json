@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "Floop CLI",
+    "category": "Versioned visual feedback for AI coding agents",
+    "description": "Publish HTML builds or live URLs, then read version-scoped visual comments, app feedback, and opt-in errors from your terminal. Give coding agents structured evidence to reproduce issues and verify fixes.",
+    "repo": "https://github.com/lijma/floop-client",
+    "url": "https://floop-server.vercel.app",
+    "language": "Python 3.10+",
+    "license": "MIT",
+    "auth": "No authentication to install; Floop account/server session required for remote review and feedback",
+    "freeTier": "MIT-licensed CLI, free to install and use. Remote review requires a compatible Floop server; hosted service terms may differ.",
+    "featured": false,
+    "tags": ["python", "cli", "visual-feedback", "bug-reporting", "coding-agents", "qa"]
   }
 ]
