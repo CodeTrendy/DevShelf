@@ -1,6 +1,6 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-23T04:36:13.756Z",
+  "updatedAt": "2026-12-27T03:59:39.791Z",
   "slug": "contributors",
   "name": "Contributors Wanted / Up for Grabs",
   "count": 35,
@@ -20,11 +20,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.386Z",
-        "latencyMs": 338,
+        "checkedAt": "2026-12-27T03:59:20.105Z",
+        "latencyMs": 314,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.386Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.105Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -51,11 +51,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.453Z",
-        "latencyMs": 402,
+        "checkedAt": "2026-12-27T03:59:20.338Z",
+        "latencyMs": 420,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.453Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.338Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -83,11 +83,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.429Z",
-        "latencyMs": 362,
+        "checkedAt": "2026-12-27T03:59:20.263Z",
+        "latencyMs": 325,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.429Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.263Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -114,11 +114,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.568Z",
-        "latencyMs": 467,
+        "checkedAt": "2026-12-27T03:59:20.297Z",
+        "latencyMs": 355,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.568Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.297Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -129,7 +129,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "ast-grep",
@@ -145,11 +145,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.511Z",
-        "latencyMs": 352,
+        "checkedAt": "2026-12-27T03:59:20.256Z",
+        "latencyMs": 306,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.511Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.256Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -176,11 +176,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.579Z",
-        "latencyMs": 388,
+        "checkedAt": "2026-12-27T03:59:20.473Z",
+        "latencyMs": 368,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.579Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.473Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -207,11 +207,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.763Z",
-        "latencyMs": 376,
+        "checkedAt": "2026-12-27T03:59:20.456Z",
+        "latencyMs": 334,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.763Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.456Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -239,12 +239,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.953Z",
-        "latencyMs": 524,
+        "checkedAt": "2026-12-27T03:59:20.825Z",
+        "latencyMs": 569,
         "redirectUrl": "https://github.com/wezterm/wezterm",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.953Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.825Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -271,12 +271,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.048Z",
-        "latencyMs": 595,
+        "checkedAt": "2026-12-27T03:59:20.768Z",
+        "latencyMs": 505,
         "redirectUrl": "https://github.com/apache/casbin",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.048Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.768Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -307,11 +307,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.942Z",
-        "latencyMs": 431,
+        "checkedAt": "2026-12-27T03:59:20.634Z",
+        "latencyMs": 337,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.942Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.634Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 7.8,
@@ -342,11 +342,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.097Z",
-        "latencyMs": 528,
+        "checkedAt": "2026-12-27T03:59:20.686Z",
+        "latencyMs": 348,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.097Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.686Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 7.8,
@@ -373,11 +373,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:39.922Z",
-        "latencyMs": 342,
+        "checkedAt": "2026-12-27T03:59:20.797Z",
+        "latencyMs": 340,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:39.922Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.797Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -388,7 +388,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Excalidraw",
@@ -404,11 +404,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.098Z",
-        "latencyMs": 335,
+        "checkedAt": "2026-12-27T03:59:20.820Z",
+        "latencyMs": 347,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.098Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.820Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -435,12 +435,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.431Z",
-        "latencyMs": 509,
+        "checkedAt": "2026-12-27T03:59:21.127Z",
+        "latencyMs": 492,
         "redirectUrl": "https://github.com/calcom/cal.diy",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.431Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.127Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -467,11 +467,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.298Z",
-        "latencyMs": 356,
+        "checkedAt": "2026-12-27T03:59:20.976Z",
+        "latencyMs": 289,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.298Z",
+      "lastCheckedAt": "2026-12-27T03:59:20.976Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -500,11 +500,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.277Z",
-        "latencyMs": 324,
+        "checkedAt": "2026-12-27T03:59:21.138Z",
+        "latencyMs": 370,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.277Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.138Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -531,11 +531,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.479Z",
-        "latencyMs": 429,
+        "checkedAt": "2026-12-27T03:59:21.158Z",
+        "latencyMs": 361,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.479Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.158Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -546,7 +546,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Chatwoot",
@@ -562,11 +562,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.482Z",
-        "latencyMs": 384,
+        "checkedAt": "2026-12-27T03:59:21.233Z",
+        "latencyMs": 412,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.482Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.233Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -593,11 +593,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.410Z",
-        "latencyMs": 312,
+        "checkedAt": "2026-12-27T03:59:21.110Z",
+        "latencyMs": 284,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.410Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.110Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -608,7 +608,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Affine",
@@ -624,11 +624,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.646Z",
-        "latencyMs": 369,
+        "checkedAt": "2026-12-27T03:59:21.380Z",
+        "latencyMs": 403,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.646Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.380Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -639,7 +639,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Dub.co",
@@ -655,12 +655,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.864Z",
-        "latencyMs": 564,
+        "checkedAt": "2026-12-27T03:59:21.562Z",
+        "latencyMs": 452,
         "redirectUrl": "https://github.com/dubinc/dub.link",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.864Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.562Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -697,12 +697,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.666Z",
-        "latencyMs": 256,
+        "checkedAt": "2026-12-27T03:59:21.324Z",
+        "latencyMs": 197,
         "redirectUrl": "https://openwearables.io/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.666Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.324Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -738,11 +738,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.873Z",
-        "latencyMs": 442,
+        "checkedAt": "2026-12-27T03:59:21.660Z",
+        "latencyMs": 521,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.873Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.660Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -753,7 +753,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "AgentShield (Good First Issues)",
@@ -779,11 +779,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.867Z",
-        "latencyMs": 388,
+        "checkedAt": "2026-12-27T03:59:21.521Z",
+        "latencyMs": 363,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.867Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.521Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -794,7 +794,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "DBShield (Good First Issues)",
@@ -820,11 +820,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:40.848Z",
-        "latencyMs": 366,
+        "checkedAt": "2026-12-27T03:59:21.573Z",
+        "latencyMs": 340,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:40.848Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.573Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -835,7 +835,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "SkillPrism (Good First Issues)",
@@ -861,11 +861,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:41.021Z",
-        "latencyMs": 375,
+        "checkedAt": "2026-12-27T03:59:23.120Z",
+        "latencyMs": 1795,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:41.021Z",
+      "lastCheckedAt": "2026-12-27T03:59:23.120Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -876,7 +876,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "PromptShield (Good First Issues)",
@@ -902,11 +902,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:41.065Z",
-        "latencyMs": 399,
+        "checkedAt": "2026-12-27T03:59:21.728Z",
+        "latencyMs": 348,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:41.065Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.728Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -917,7 +917,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "FinePrintAI (Good First Issues)",
@@ -943,11 +943,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:41.191Z",
-        "latencyMs": 343,
+        "checkedAt": "2026-12-27T03:59:21.859Z",
+        "latencyMs": 338,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:41.191Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.859Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -958,7 +958,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "mcp-builder-kit (Good First Issues)",
@@ -984,11 +984,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:41.184Z",
-        "latencyMs": 320,
+        "checkedAt": "2026-12-27T03:59:21.875Z",
+        "latencyMs": 312,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:41.184Z",
+      "lastCheckedAt": "2026-12-27T03:59:21.875Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -999,7 +999,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Poly (Good First Issues)",
@@ -1025,11 +1025,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:41.234Z",
-        "latencyMs": 366,
+        "checkedAt": "2026-12-27T03:59:22.063Z",
+        "latencyMs": 489,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:41.234Z",
+      "lastCheckedAt": "2026-12-27T03:59:22.063Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -1040,7 +1040,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Awesome AI Agent Security (Good First Issues)",
@@ -1066,11 +1066,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:41.216Z",
-        "latencyMs": 343,
+        "checkedAt": "2026-12-27T03:59:22.028Z",
+        "latencyMs": 368,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:41.216Z",
+      "lastCheckedAt": "2026-12-27T03:59:22.028Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -1081,7 +1081,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "BharatBox Web",
@@ -1106,12 +1106,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:41.738Z",
-        "latencyMs": 716,
-        "redirectUrl": "https://itspsr.github.io/bharatbox/",
+        "checkedAt": "2026-12-27T03:59:22.218Z",
+        "latencyMs": 489,
+        "redirectUrl": "http://bharatbox.cloud/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:41.738Z",
+      "lastCheckedAt": "2026-12-27T03:59:22.218Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -1122,7 +1122,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "TrueDraft CAD",
@@ -1148,6 +1148,16 @@
       ],
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-12-27T03:59:21.975Z",
+        "latencyMs": 115,
+        "redirectUrl": "https://www.truedraftcad.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-12-27T03:59:21.975Z",
       "tokenFootprint": 165,
       "compactedTokens": 58,
       "sandboxScore": 9,
@@ -1158,7 +1168,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Free Model Aggregator",
@@ -1180,6 +1190,16 @@
       "goodFirstIssues": "https://github.com/aryanpatelx/free-model-aggregator/issues",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-12-27T03:59:22.217Z",
+        "latencyMs": 341,
+        "redirectUrl": "https://aryanpatelx.github.io/free-model-aggregator/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-12-27T03:59:22.217Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1190,7 +1210,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Locale Check",
@@ -1213,6 +1233,15 @@
       "goodFirstIssues": "https://github.com/volkan-creator/locale-check/issues",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-12-27T03:59:22.449Z",
+        "latencyMs": 474,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-12-27T03:59:22.449Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -1223,7 +1252,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     }
   ]
 }

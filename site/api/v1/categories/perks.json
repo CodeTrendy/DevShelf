@@ -1,6 +1,6 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-23T04:36:13.756Z",
+  "updatedAt": "2026-12-27T03:59:39.791Z",
   "slug": "perks",
   "name": "Developer Perks & Startup Credits",
   "count": 31,
@@ -18,12 +18,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.301Z",
-        "latencyMs": 361,
+        "checkedAt": "2026-12-27T03:59:29.326Z",
+        "latencyMs": 381,
         "redirectUrl": "https://www.jetbrains.com/community/opensource/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.301Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.326Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -34,7 +34,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Sentry for Open Source",
@@ -50,12 +50,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.525Z",
-        "latencyMs": 470,
+        "checkedAt": "2026-12-27T03:59:29.566Z",
+        "latencyMs": 599,
         "redirectUrl": "https://sentry.io/for/open-source/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.525Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.566Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -66,7 +66,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "GitHub for Startups",
@@ -81,11 +81,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.697Z",
-        "latencyMs": 447,
+        "checkedAt": "2026-12-27T03:59:29.236Z",
+        "latencyMs": 189,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.697Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.236Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -96,7 +96,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "AWS Activate Founders",
@@ -111,12 +111,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.550Z",
-        "latencyMs": 276,
+        "checkedAt": "2026-12-27T03:59:29.502Z",
+        "latencyMs": 325,
         "redirectUrl": "https://aws.amazon.com/startups/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.550Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.502Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -127,7 +127,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Google Cloud for Startups",
@@ -142,11 +142,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.686Z",
-        "latencyMs": 385,
+        "checkedAt": "2026-12-27T03:59:29.499Z",
+        "latencyMs": 263,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.686Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.499Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -157,7 +157,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "DigitalOcean Open Source Sponsorship",
@@ -172,11 +172,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.523Z",
-        "latencyMs": 69,
+        "checkedAt": "2026-12-27T03:59:29.391Z",
+        "latencyMs": 65,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.523Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.391Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -187,7 +187,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Postman Open Source Sponsorship",
@@ -202,11 +202,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.676Z",
-        "latencyMs": 158,
+        "checkedAt": "2026-12-27T03:59:29.504Z",
+        "latencyMs": 113,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.676Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.504Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -217,7 +217,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Datadog for Open Source",
@@ -232,12 +232,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.840Z",
-        "latencyMs": 317,
+        "checkedAt": "2026-12-27T03:59:29.712Z",
+        "latencyMs": 247,
         "redirectUrl": "https://www.datadoghq.com/partner/open-source/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.840Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.712Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -248,7 +248,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "BrowserStack Open Source",
@@ -260,14 +260,14 @@
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
       "linkHealth": {
-        "status": "degraded",
+        "status": "down",
         "ok": false,
         "httpStatus": "PARKED_DOMAIN",
-        "checkedAt": "2026-12-20T03:24:48.659Z",
-        "latencyMs": 134,
-        "consecutiveFailures": 2
+        "checkedAt": "2026-12-27T03:59:29.625Z",
+        "latencyMs": 126,
+        "consecutiveFailures": 3
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.659Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.625Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -278,7 +278,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Docker Open Source Community",
@@ -293,12 +293,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.767Z",
-        "latencyMs": 217,
+        "checkedAt": "2026-12-27T03:59:29.764Z",
+        "latencyMs": 262,
         "redirectUrl": "https://www.docker.com/community/open-source/application/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.767Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.764Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -309,7 +309,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "JetBrains Mono",
@@ -324,11 +324,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:48.983Z",
-        "latencyMs": 430,
+        "checkedAt": "2026-12-27T03:59:29.851Z",
+        "latencyMs": 347,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:48.983Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.851Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -339,7 +339,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Fira Code",
@@ -354,11 +354,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.101Z",
-        "latencyMs": 442,
+        "checkedAt": "2026-12-27T03:59:29.995Z",
+        "latencyMs": 428,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.101Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.995Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -369,7 +369,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Cascadia Code",
@@ -384,11 +384,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.273Z",
-        "latencyMs": 597,
+        "checkedAt": "2026-12-27T03:59:30.093Z",
+        "latencyMs": 467,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.273Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.093Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -399,7 +399,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "GitHub Student Developer Pack",
@@ -414,11 +414,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:50.888Z",
-        "latencyMs": 2202,
+        "checkedAt": "2026-12-27T03:59:31.722Z",
+        "latencyMs": 2010,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:50.888Z",
+      "lastCheckedAt": "2026-12-27T03:59:31.722Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -429,7 +429,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Microsoft for Startups Founders Hub",
@@ -444,12 +444,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:55.346Z",
-        "latencyMs": 6649,
+        "checkedAt": "2026-12-27T03:59:34.562Z",
+        "latencyMs": 4797,
         "redirectUrl": "https://www.microsoft.com/en-us/startups",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:55.346Z",
+      "lastCheckedAt": "2026-12-27T03:59:34.562Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -460,7 +460,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Cloudflare for Open Source",
@@ -476,12 +476,12 @@
         "status": "down",
         "ok": false,
         "httpStatus": "SOFT_404",
-        "checkedAt": "2026-12-20T03:24:49.283Z",
-        "latencyMs": 516,
+        "checkedAt": "2026-12-27T03:59:30.261Z",
+        "latencyMs": 410,
         "redirectUrl": "https://www.cloudflare.com/open-source-sponsorship/",
-        "consecutiveFailures": 4
+        "consecutiveFailures": 5
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.283Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.261Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -492,7 +492,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "1Password for Open Source",
@@ -508,11 +508,11 @@
         "status": "down",
         "ok": false,
         "httpStatus": "SOFT_404",
-        "checkedAt": "2026-12-20T03:24:49.078Z",
-        "latencyMs": 238,
-        "consecutiveFailures": 4
+        "checkedAt": "2026-12-27T03:59:29.987Z",
+        "latencyMs": 132,
+        "consecutiveFailures": 5
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.078Z",
+      "lastCheckedAt": "2026-12-27T03:59:29.987Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -523,7 +523,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Netlify for Open Source",
@@ -540,12 +540,12 @@
         "status": "down",
         "ok": false,
         "httpStatus": "PARKED_DOMAIN",
-        "checkedAt": "2026-12-20T03:24:49.218Z",
-        "latencyMs": 251,
+        "checkedAt": "2026-12-27T03:59:30.356Z",
+        "latencyMs": 369,
         "redirectUrl": "https://www.netlify.com/open-source/",
-        "consecutiveFailures": 3
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.218Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.356Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -556,7 +556,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Vercel for Open Source",
@@ -572,12 +572,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.292Z",
-        "latencyMs": 309,
+        "checkedAt": "2026-12-27T03:59:30.299Z",
+        "latencyMs": 304,
         "redirectUrl": "https://vercel.com/docs/plans/pro-plan",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.292Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.299Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -588,7 +588,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "GitLab for Open Source",
@@ -603,12 +603,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.231Z",
-        "latencyMs": 153,
+        "checkedAt": "2026-12-27T03:59:30.219Z",
+        "latencyMs": 126,
         "redirectUrl": "https://about.gitlab.com/solutions/open-source/join/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.231Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.219Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -619,7 +619,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Atlassian Open Source Project Licensing",
@@ -634,11 +634,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.326Z",
-        "latencyMs": 224,
+        "checkedAt": "2026-12-27T03:59:30.350Z",
+        "latencyMs": 174,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.326Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.350Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -649,7 +649,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "JetBrains Student Pack",
@@ -664,12 +664,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.395Z",
-        "latencyMs": 177,
+        "checkedAt": "2026-12-27T03:59:30.411Z",
+        "latencyMs": 192,
         "redirectUrl": "https://www.jetbrains.com/academy/student-pack/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.395Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.411Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -680,7 +680,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Notion for Education",
@@ -695,12 +695,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.572Z",
-        "latencyMs": 341,
+        "checkedAt": "2026-12-27T03:59:30.586Z",
+        "latencyMs": 325,
         "redirectUrl": "https://www.notion.com/product/notion-for-education",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.572Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.586Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -711,7 +711,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Twilio Startups Program",
@@ -727,11 +727,11 @@
         "status": "down",
         "ok": false,
         "httpStatus": "SOFT_404",
-        "checkedAt": "2026-12-20T03:24:49.382Z",
-        "latencyMs": 109,
-        "consecutiveFailures": 4
+        "checkedAt": "2026-12-27T03:59:30.399Z",
+        "latencyMs": 100,
+        "consecutiveFailures": 5
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.382Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.399Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -742,7 +742,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Figma for Education",
@@ -757,12 +757,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.857Z",
-        "latencyMs": 574,
+        "checkedAt": "2026-12-27T03:59:31.233Z",
+        "latencyMs": 883,
         "redirectUrl": "https://www.figma.com/education/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.857Z",
+      "lastCheckedAt": "2026-12-27T03:59:31.233Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -773,7 +773,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "MongoDB for Startups",
@@ -788,12 +788,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:50.710Z",
-        "latencyMs": 1418,
+        "checkedAt": "2026-12-27T03:59:31.162Z",
+        "latencyMs": 806,
         "redirectUrl": "https://www.mongodb.com/solutions/startups",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:50.710Z",
+      "lastCheckedAt": "2026-12-27T03:59:31.162Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -804,7 +804,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Codecov for Open Source",
@@ -819,12 +819,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.793Z",
-        "latencyMs": 467,
+        "checkedAt": "2026-12-27T03:59:30.881Z",
+        "latencyMs": 482,
         "redirectUrl": "https://about.codecov.io/pricing/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.793Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.881Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -835,7 +835,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Crowdin for Open Source",
@@ -851,11 +851,11 @@
         "status": "down",
         "ok": false,
         "httpStatus": "SOFT_404",
-        "checkedAt": "2026-12-20T03:24:49.690Z",
-        "latencyMs": 307,
-        "consecutiveFailures": 4
+        "checkedAt": "2026-12-27T03:59:30.686Z",
+        "latencyMs": 274,
+        "consecutiveFailures": 5
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.690Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.686Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -866,7 +866,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Termius for Students",
@@ -881,11 +881,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.538Z",
-        "latencyMs": 143,
+        "checkedAt": "2026-12-27T03:59:30.667Z",
+        "latencyMs": 81,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.538Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.667Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -896,7 +896,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "Snyk for Open Source",
@@ -911,12 +911,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:50.047Z",
-        "latencyMs": 509,
+        "checkedAt": "2026-12-27T03:59:31.250Z",
+        "latencyMs": 662,
         "redirectUrl": "https://snyk.io/plans/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:50.047Z",
+      "lastCheckedAt": "2026-12-27T03:59:31.250Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -927,7 +927,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     },
     {
       "name": "12happy for Open Source",
@@ -942,11 +942,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-20T03:24:49.852Z",
-        "latencyMs": 279,
+        "checkedAt": "2026-12-27T03:59:30.843Z",
+        "latencyMs": 176,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-20T03:24:49.852Z",
+      "lastCheckedAt": "2026-12-27T03:59:30.843Z",
       "tokenFootprint": 120,
       "compactedTokens": 42,
       "sandboxScore": 9,
@@ -957,7 +957,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-27"
     }
   ]
 }
