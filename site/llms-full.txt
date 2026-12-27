@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2864,6 +2864,16 @@
 - **URL**: https://lumioui.com/docs/cli
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lumioui-cli.html
 - **Description**: Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.
+
+### Runbend
+- **Category**: GitHub Actions critical path analysis
+- **Pricing Model**: Free and open source. No usage quota for local analysis. Public run imports are subject to GitHub API limits.
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **Auth**: No sign-in or key for the example, local files or public GitHub runs. Private repositories require read access.
+- **URL**: https://chidori31.github.io/runbend
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/runbend.html
+- **Description**: Runbend replays a completed GitHub Actions run to estimate which job or step changes would shorten CI. Its CLI can also find the smallest total cut in job time for a deadline and export an interactive offline report.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

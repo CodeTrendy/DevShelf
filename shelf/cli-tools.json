@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "Runbend",
+    "category": "GitHub Actions critical path analysis",
+    "description": "Runbend replays a completed GitHub Actions run to estimate which job or step changes would shorten CI. Its CLI can also find the smallest total cut in job time for a deadline and export an interactive offline report.",
+    "repo": "https://github.com/chidori31/runbend",
+    "url": "https://chidori31.github.io/runbend",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "auth": "No sign-in or key for the example, local files or public GitHub runs. Private repositories require read access.",
+    "freeTier": "Free and open source. No usage quota for local analysis. Public run imports are subject to GitHub API limits.",
+    "featured": false,
+    "tags": ["github-actions", "critical-path", "ci-cd", "devops", "performance", "cli"]
   }
 ]
