@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "WorkflowXRay",
+    "category": "GitHub Actions workflow visualizer",
+    "description": "WorkflowXRay turns GitHub Actions YAML into an interactive job graph. Developers can inspect matrix combinations and estimate runner costs before a push, or run checks locally with the Node.js CLI.",
+    "repo": "https://github.com/jaimecab/workflowxray",
+    "url": "https://jaimecab.github.io/WorkflowXRay",
+    "language": "TypeScript / Node.js",
+    "license": "Apache-2.0",
+    "auth": "No account or API key required for local workflows",
+    "freeTier": "Free and open source. No usage quota for local analysis. Optional public repository imports are subject to GitHub API limits.",
+    "featured": false,
+    "tags": ["github-actions", "ci-cd", "devops", "workflow", "visualization", "cli"]
   }
 ]
