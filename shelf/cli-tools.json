@@ -2012,5 +2012,27 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "FileForge",
+    "category": "87 browser-based tools for file conversion, images, text and units",
+    "description": "FileForge is a free, MIT-licensed web toolkit with 87 tools for converting files, images, documents and running calculations — PDF, image, text and unit tools that run entirely in the browser, with no signup required. Built by Dre Dev alongside the CoatCalc MCP server.",
+    "repo": "https://github.com/andronaft/fileforge",
+    "url": "https://zhukovskyi.space/tools/fileforge",
+    "language": "JavaScript (static web app; Python build tooling)",
+    "license": "MIT",
+    "auth": "No key required — runs fully in the browser",
+    "freeTier": "100% free, unlimited, no account",
+    "featured": false,
+    "tags": [
+      "file-conversion",
+      "pdf",
+      "image-tools",
+      "text-tools",
+      "unit-converter",
+      "calculators",
+      "browser-tools",
+      "productivity"
+    ]
   }
 ]

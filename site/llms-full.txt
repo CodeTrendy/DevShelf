@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2864,6 +2864,16 @@
 - **URL**: https://lumioui.com/docs/cli
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lumioui-cli.html
 - **Description**: Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.
+
+### FileForge
+- **Category**: 87 browser-based tools for file conversion, images, text and units
+- **Pricing Model**: 100% free, unlimited, no account
+- **License**: MIT
+- **Language**: JavaScript (static web app; Python build tooling)
+- **Auth**: No key required — runs fully in the browser
+- **URL**: https://zhukovskyi.space/tools/fileforge
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fileforge.html
+- **Description**: FileForge is a free, MIT-licensed web toolkit with 87 tools for converting files, images, documents and running calculations — PDF, image, text and unit tools that run entirely in the browser, with no signup required. Built by Dre Dev alongside the CoatCalc MCP server.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
